@@ -8,9 +8,19 @@
         "com.openai": {
           "auth": {
             "type": "oauth",
-            "client": { "mode": "dcr" },
-            "baseScopes": ["ideas:create"],
-            "defaultScopes": ["captures:receipt", "workspace"]
+            "client": {
+              "mode": "dcr"
+            },
+            "authorizationUrl": "https://commascripts.com/authorize",
+            "tokenUrl": "https://commascripts.com/oauth/token",
+            "registrationUrl": "https://commascripts.com/oauth/register",
+            "baseScopes": [
+              "ideas:create"
+            ],
+            "defaultScopes": [
+              "captures:receipt",
+              "workspace"
+            ]
           }
         }
       }
