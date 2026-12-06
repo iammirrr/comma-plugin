@@ -1,7 +1,7 @@
 {
   "name": "comma",
   "version": "1.1.0",
-  "description": "research (documents into videos, each on a reel shape that fits), vlog (this session as a video), make (one topic into a script), edit (an editing prompt in the style of a reel that worked), idea and find. Everything lands in your Comma app.",
+  "description": "Write short-form video scripts using reel structures from Comma’s library, then save drafts, versions, and ideas to your Comma workspace.",
   "author": {
     "name": "Mir Fahad",
     "email": "support@commascripts.com",

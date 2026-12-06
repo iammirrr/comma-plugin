@@ -7,7 +7,7 @@
     {
       "name": "comma",
       "source": "./claude",
-      "description": "Turn your research into a reel script in Comma's format, and save it to your Comma Drafts."
+      "description": "Write short-form video scripts using reel structures from Comma’s library, then save drafts, versions, and ideas to your Comma workspace."
     }
   ],
   "metadata": {
