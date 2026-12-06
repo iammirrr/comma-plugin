@@ -16,5 +16,18 @@
       "type": "http",
       "url": "https://commascripts.com/mcp"
     }
-  }
+  },
+  "repository": "https://github.com/iammirrr/comma-plugin",
+  "documentationUrl": "https://commascripts.com/connect/",
+  "termsOfServiceUrl": "https://commascripts.com/terms/",
+  "supportUrl": "https://commascripts.com/support/",
+  "keywords": [
+    "video scripts",
+    "short-form video",
+    "reels",
+    "scriptwriting",
+    "hooks",
+    "content creation",
+    "teleprompter"
+  ]
 }
