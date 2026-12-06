@@ -3,11 +3,18 @@
   "version": "1.1.0",
   "description": "research (documents into videos, each on a reel shape that fits), vlog (this session as a video), make (one topic into a script), edit (an editing prompt in the style of a reel that worked), idea and find. Everything lands in your Comma app.",
   "author": {
-    "name": "Mir Fahad"
+    "name": "Mir Fahad",
+    "email": "support@commascripts.com",
+    "url": "https://commascripts.com/"
   },
   "homepage": "https://commascripts.com",
-  "documentationUrl": "https://commascripts.com/connect/",
   "privacyPolicyUrl": "https://commascripts.com/privacy/",
-  "icon": "./assets/comma-512.png",
-  "license": "UNLICENSED"
+  "license": "UNLICENSED",
+  "icon": ".claude-plugin/icon.png",
+  "mcpServers": {
+    "comma": {
+      "type": "http",
+      "url": "https://commascripts.com/mcp"
+    }
+  }
 }

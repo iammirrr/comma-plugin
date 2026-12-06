@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "comma",
-      "source": "./",
+      "source": "./claude",
       "description": "Turn your research into a reel script in Comma's format, and save it to your Comma Drafts."
     }
   ],

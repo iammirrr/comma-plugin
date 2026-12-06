@@ -1,5 +1,0 @@
-{
-  "mcpServers": {
-    "comma": { "type": "http", "url": "https://commascripts.com/mcp" }
-  }
-}
