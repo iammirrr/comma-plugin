@@ -1,5 +1,5 @@
 {
   "mcpServers": {
-    "comma": { "type": "http", "url": "https://comma.mirfahad.com/mcp" }
+    "comma": { "type": "http", "url": "https://commascripts.com/mcp" }
   }
 }

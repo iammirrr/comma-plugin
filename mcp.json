@@ -3,7 +3,7 @@
   "mcpServers": {
     "comma": {
       "type": "streamable-http",
-      "url": "https://comma.mirfahad.com/mcp",
+      "url": "https://commascripts.com/mcp",
       "extensions": {
         "com.openai": {
           "auth": {

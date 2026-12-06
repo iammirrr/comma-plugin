@@ -1,14 +1,14 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "comma",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Write short-form video scripts using reel structures from Comma’s library, then save drafts, versions, and ideas to your Comma workspace.",
   "author": {
     "name": "Mir Fahad",
-    "email": "comma@mirfahad.com",
-    "url": "https://comma.mirfahad.com/"
+    "email": "support@commascripts.com",
+    "url": "https://commascripts.com/"
   },
-  "homepage": "https://comma.mirfahad.com/",
+  "homepage": "https://commascripts.com/",
   "keywords": ["video", "scriptwriting", "ideas"],
   "extensions": {
     "com.openai": {
@@ -24,10 +24,10 @@
           "Save drafts, script versions, and ideas",
           "Get editing guidance for a reel"
         ],
-        "websiteURL": "https://comma.mirfahad.com/",
-        "supportURL": "https://comma.mirfahad.com/support/",
-        "privacyPolicyURL": "https://comma.mirfahad.com/privacy/",
-        "termsOfServiceURL": "https://comma.mirfahad.com/terms/",
+        "websiteURL": "https://commascripts.com/",
+        "supportURL": "https://commascripts.com/support/",
+        "privacyPolicyURL": "https://commascripts.com/privacy/",
+        "termsOfServiceURL": "https://commascripts.com/terms/",
         "defaultPrompt": [
           "Help me write a short video script about the two-minute rule with Comma.",
           "Show my latest drafts in Comma.",
